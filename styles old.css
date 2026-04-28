@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Roboto+Serif:ital,opsz,wght@0..1,8..144,100..700&display=swap");
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Serif:ital,opsz,wght@0,8..144,100..900;1,8..144,100..900&display=swap');
 :root {
   --black: #120116;
   --darkblack: #010014;
@@ -53,7 +53,7 @@
 
 :focus {
   box-shadow: inset 0 0 0 5px var(--primary) !important;
-  border-radius: 0px !important;
+  border-radius: 0 !important;
   outline: none;
   transition: none !important;
 }
@@ -63,8 +63,8 @@ body {
   background-color: var(--bg);
   font-family: "Roboto Serif", "Times New Roman", "Times", "serif";
   color: var(--text);
-  padding: 0px 30px;
-  margin: 0px;
+  padding: 0 30px;
+  margin: 0;
   justify-content: center;
   flex-direction: column;
   align-items: center;
@@ -76,8 +76,8 @@ body {
   height: calc(100vh - 120px);
   background-color: var(--mg);
   padding: 15px;
-  margin: 0px auto 30px;
-  border-radius: 60px 0px 0px 60px;
+  margin: 30px auto;
+  border-radius: 60px 0 0 60px;
   color: var(--text);
   overflow: auto;
   overflow-wrap: normal;
@@ -93,27 +93,17 @@ body {
   column-gap: 15px;
 }
 
-.blurbtext {
-  margin: 0px;
-  border-radius: 0px 30px 30px;
-  cursor: auto;
-  background-color: var(--fg);
-  padding: 15px 30px;
-}
 
 #titlebox {
   box-sizing: border-box;
   font-weight: 400;
+  padding: 0;
   background-color: var(--mg);
-  padding: 0px 60px 0px 0px;
-  border-radius: 0px 60px 0px 0px;
+  border-radius: 60px;
   font-size: 12pt;
   z-index: 0;
-  margin: 30px auto 0px;
+  margin: 30px auto;
   text-align: left;
-  top: 0px;
-  left: 0px;
-  height: 60px;
   max-width: 1000px;
   text-decoration: none;
   color: #120116;
@@ -121,15 +111,14 @@ body {
 
 #title {
   background-color: var(--bg);
-  margin: 0px 15px 0px 0px;
-  padding: 0px;
+  margin: 15px;
+  padding: 15px;
   z-index: 0;
-  border-radius: 0px 0px 60px;
+  border-radius: 60px;
   overflow: hidden;
   order: 0;
   font-weight: 700;
   font-size: 14pt;
-  height: 60px;
   text-overflow: clip;
   color: var(--text);
   min-width: 120px;
@@ -145,61 +134,54 @@ body {
   align-items: flex-start;
 }
 
-.navbar {
-  border-radius: 0px 0px 30px 30px;
-  border-width: 0px;
+.navbar > a {
+  border-radius: 30px;
+  border-width: 0;
   border-style: none;
   background-color: var(--fg);
   text-align: center;
-  margin: 0px auto;
-  height: 60px;
+  margin: 15px;
   min-width: 90px;
   flex-grow: 0;
   flex-shrink: 1;
 transition: flex-grow 0.5s ease 0.1s, font-weight 0.1s ease 0.3s, border-radius 0.5s ease 0s;
   display: flex;
   justify-content: space-around;
-  padding: 0px;
+  padding: 15px;
   align-items: stretch;
   align-self: center;
   position: relative;
 }
 
 #bar {
-  padding: 0px;
-  margin: 0px;
+  padding: 0;
+  margin: 0;
+  border-radius: 60px;
   display: flex;
   align-items: center;
   list-style-type: none;
   flex-direction: row;
   justify-content: space-between;
   overflow: auto;
-  column-gap: 15px;
 }
 
-.navlink {
-  box-sizing: border-box;
-  padding: 15px;
-  width: 100%;
-  height: 100%;
-}
 
 #homelink {
-  padding-left: 0px;
+  padding-left: 0;
   padding-right: 60px;
 }
 
 @media not (prefers-reduced-motion) {
-  .navbar:hover {
+  .navbar:hover > a {
     flex-grow: 1;
     flex-shrink: 0;
     font-weight: 700;
-    border-radius: 0px 0px 60px 60px;
+    border-radius: 60px;
   }
 }
 
 @media (prefers-reduced-motion) {
-  .navbar:hover {
+  .navbar:hover > a {
     outline-width: 5px; 
     outline-style: solid;
     outline-color: var(--primary);
@@ -209,7 +191,10 @@ transition: flex-grow 0.5s ease 0.1s, font-weight 0.1s ease 0.3s, border-radius 
 
 .blurb {
   box-sizing: border-box;
+  background-color: var(--fg);
   margin: 15px;
+  padding: 30px;
+  border-radius: 30px;
   text-align: left;
   vertical-align: baseline;
   flex-direction: column;
@@ -219,30 +204,22 @@ transition: flex-grow 0.5s ease 0.1s, font-weight 0.1s ease 0.3s, border-radius 
   align-self: center;
 }
 
-.blurbtitle {
-  padding: 15px 30px 0px;
+.blurb > h1 {
   font-weight: 700;
-  background-color: var(--fg);
-  border-radius: 30px 30px 0px 0px;
-  display: inline-block;
-  margin: 0px;
 }
 
-header {
-  margin-bottom: 0px;
-}
 
 #watermark {
   padding: 15px;
   background-color: var(--bg);
   width: 90px;
   height: 90px;
-  border-radius: 60px 60px 0px;
-  bottom: 0px !important;
+  border-radius: 60px 60px 0;
+  bottom: 0 !important;
   z-index: 1;
   margin-top: auto !important;
   margin-right: -30px;
-  margin-bottom: 0px !important;
+  margin-bottom: 0 !important;
   margin-left: 15px;
   align-self: flex-end;
   align-items: flex-end;
@@ -269,9 +246,9 @@ header {
 
 #sike-pona {
   height: 100%;
-  margin: 0px;
+  margin: 0;
   display: flex;
-  padding: 0px 15px;
+  padding: 0 15px;
   column-gap: 15px;
   flex-wrap: wrap;
   place-content: center space-between;
@@ -293,7 +270,7 @@ header {
 
 #sike-pona #left, #sike-pona #right, #sike-pona #mid {
   border-radius: 30px;
-  margin: 0px 15px;
+  margin: 0 15px;
   height: 45px;
   min-width: 60px;
   background-color: var(--bg);
@@ -320,10 +297,10 @@ transition: flex-grow 0.5s ease 0.1s, font-weight 0.1s ease 0.1s;
 
 #sike-pona .tokipona {
   height: 1em;
-  margin: 0px 5px;
+  margin: 0 5px;
   vertical-align: text-top;
   animation: 0.7s linear 0s normal forwards infinite running swim;
-  transform-origin: 50% 80% 0px;
+  transform-origin: 50% 80% 0;
 }
 
 @keyframes swim {
@@ -392,13 +369,13 @@ transition: flex-grow 0.5s ease 0.1s, font-weight 0.1s ease 0.3s;
   box-sizing: border-box;
   width: 100%;
   border-radius: 30px 30px 0 0;
-  border-width: 0px;
+  border-width: 0;
   border-style: none;
   color: var(--text);
   background-color: var(--bg);
   padding: 15px 30px;
   text-align: center;
-  margin: 0px;
+  margin: 0;
   cursor: pointer;
   transition: border-radius 0.5s ease 0s;
 }
@@ -409,13 +386,13 @@ transition: flex-grow 0.5s ease 0.1s, font-weight 0.1s ease 0.3s;
   height: auto;
   width: 100%;
   border-radius: 30px 30px 0 0;
-  border-width: 0px;
+  border-width: 0;
   border-style: none;
   color: var(--text);
   background-color: var(--bg);
   padding: 15px 30px;
   text-align: center;
-  margin: 0px;
+  margin: 0;
   cursor: pointer;
   display: flex;
   flex-direction: column;
@@ -451,11 +428,11 @@ transition: flex-grow 0.5s ease 0.1s, font-weight 0.1s ease 0.3s;
   flex-grow: 0;
   flex-shrink: 0;
   height: auto;
-  max-height: 0px;
-  font-size: 0pt;
+  max-height: 0;
+  font-size: 0;
   width: 100%;
-  padding: 0px;
-  margin: 0px;
+  padding: 0;
+  margin: 0;
   background-color: var(--fg);
   border-radius: 30px;
   transition: margin 0.5s ease 0.2s, flex-grow 0.5s ease 0.1s, font-size 0.3s ease 0.2s, max-height 0.5s ease 0.2s, font-weight 0.1s ease 0.3s;
@@ -477,11 +454,11 @@ transition: flex-grow 0.5s ease 0.1s, font-weight 0.1s ease 0.3s;
   display: block;
   width: 100%;
   height: auto;
-  max-height: 0px;
+  max-height: 0;
   cursor: pointer;
-  padding: 0px;
+  padding: 0;
   align-self: stretch;
-  margin: 0px;
+  margin: 0;
   transition: padding 0.5s ease 0.2s, max-height 0.5s ease 0.2s;
 }
 

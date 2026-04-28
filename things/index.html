@@ -1,44 +1,126 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <meta http-equiv="content-type" content="text/html; charset=windows-1252">
-    <link type="text/css" rel="stylesheet" href="../styles.css">
-    <title>Things, on ParanormalChicken's webthing</title>
-  </head>
-  <body>
-    <nav id="titlebox">
-      <ul id="bar">
-        <li id="title"> <a class="navlink" id="homelink" href="../" type="link">
-            Paranormalchicken's Webthing </a> </li>
-        <li class="navbar" id="selected"> <a class="navlink" href="../things/"
-            type="link"> Things </a> </li>
-        <li class="navbar"> <a class="navlink" href="../now/" type="link">Now</a>
-        </li>
-        <li class="navbar"> <a class="navlink" href="../brain/" type="link">Brain</a>
-        </li>
-        <li class="navbar"> <a class="navlink" href="../links/" type="link">Links</a>
-        </li>
-      </ul>
-    </nav>
-    <main id="backdrop"> <a id="top"></a>
-      <section class="blurb">
-        <h1 class="blurbtitle" id="things"> This is things!!</h1>
-        <p class="blurbtext"> Welcome to things!!<br>
-          I'm putting fun things here!</p>
-      </section>
-      <ul id="scrollbuttons">
-        <li class="scrollthings"> <a class="scrolllink" href="../" type="link">
-            Back </a> </li>
-        <li class="scrollthings">
-          <ul class="jumptos">
-            Jump to...
-            <li class="jumpthing"><a class="jumplink" href="#things" type="link">This is Things!!</a></li>
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <base href="../">  
+  <link rel="stylesheet" href="style.css">
+  <title>ParanormalChicken's Things</title>
+</head>
+<body>
+  <!--Navbar-->
+  <nav>
+    <a href="./index.html" id="home-button">
+        ParanormalChicken's Webthing
+    </a>
+    <div id="nav-bar">
+      <a href="things/" class="nav-item current-page">
+        Things
+      </a>
+      <a href="now/" class="nav-item">
+        Now
+      </a>
+      <a href="blog/" class="nav-item">
+        Blog
+      </a>
+    </div>
+  </nav>
+  <!--Page Content-->
+  <main>
+    <!--Breadcrumbs Tree-->
+    <aside id="breadcrumbs-tree">
+      <ul class="tree-item">
+        <li class="tree-text"><a href="">Root</a></li>
+        <ul class="tree-item">
+          <li class="tree-text"><a href="../Nibling/">Nibling</a></li>
+        </ul>
+        <ul class="tree-item">
+          <li class="tree-text"><a href="../Nibling/">Nibling</a></li>
+        </ul>
+        <ul class="tree-item">
+          <li class="tree-text"><a href="./">Parent</a></li>
+          <ul class="tree-item">
+            <li class="tree-text"><a href="./index old.html">Sibling</a></li>
           </ul>
-        </li>
-        <li class="scrollthings"> <a class="scrolllink" href="#top"> To top </a>
-        </li>
+          <ul class="tree-item current-page">
+            <li class="tree-text"><a href="./index.html">This Page</a></li>
+          </ul>
+        </ul>
       </ul>
-      <img src="../signature%202023.svg" alt="Webpage Designed by ParanormalChicken in 2023"
-        title="ParanormalChicken Watermark" id="watermark"> </main>
-  </body>
-</html>
+      <a id="back-button" href="./">
+        Back
+      </a>
+    </aside>
+    <!--Main Section-->
+    <article class="content">
+    <a id="top"></a>
+      <hgroup class="blurb">
+        <h1 class="blurb-title" id="title1">
+          <a href="#title1">Title</a>
+        </h1>
+        <section class="blurb-text">
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+            eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim
+            ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut
+            aliquip ex ea commodo consequat. Duis aute irure dolor in
+            reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla
+            pariatur. Excepteur sint occaecat cupidatat non proident, sunt in
+            culpa qui officia deserunt mollit anim id est laborum.
+          </p>
+          <h2 id="header1"><a href="#header1">Header</a></h2>
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+            eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim
+            ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut
+            aliquip ex ea commodo consequat. Duis aute irure dolor in
+            reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla
+            pariatur. Excepteur sint occaecat cupidatat non proident, sunt in
+            culpa qui officia deserunt mollit anim id est laborum.
+          </p>
+          <hr>
+          <p><a href="https://www.example.com">Link to somewhere</a></p>
+          <blockquote>
+            <p>Quote, or something</p>
+          </blockquote>
+          <img src="./img.png" width=200 alt="Anthropomorphic green ghost chicken wearing a teal hoodie with finger out on a space background"/>
+          <small>(small text)</small>
+        </section>
+      </hgroup>
+      <hgroup class="blurb">
+        <h1 class="blurb-title" id="title2">
+          <a href="#title2">Title</a>
+        </h1>
+        <section class="blurb-text">
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+            eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim
+            ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut
+            aliquip ex ea commodo consequat. Duis aute irure dolor in
+            reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla
+            pariatur. Excepteur sint occaecat cupidatat non proident, sunt in
+            culpa qui officia deserunt mollit anim id est laborum.
+          </p>
+        </section>
+      </hgroup>
+    </article>
+    <!--Scroll Tree-->
+    <aside id="scroll-tree">
+    <ul class="tree-item">
+      <li class="tree-text"><a href="#">This Page</a></li>
+        <ul class="tree-item">
+          <li class="tree-text"><a href="#title1">Title</a></li>
+          <ul class="tree-item">
+            <li class="tree-text"><a href="#header1">Header</a></li>
+          </ul>
+        </ul>
+        <ul class="tree-item">
+          <li class="tree-text"><a href="#title2">Title</a></li>
+        </ul>
+      </ul>
+      <a id="top-button" href="#top">
+        Top
+      </a>
+    </aside>
+  </main>
+</body>
